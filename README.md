@@ -75,3 +75,9 @@ pebble install --emulator diorite  # 144x168 黑白
 - [GenRyuMin (源流明體)](https://github.com/ButTaiwan/genryu-font) — SIL Open Font License 1.1
 - [@rebble/clay](https://github.com/pebble-dev/clay) — MIT License
 - [zh-TW_Pixel](https://github.com/ping840907/zh-TW_Pixel) — 設計靈感與中文時間顯示規則基礎
+
+---
+
+## 授權條款 (License)
+
+本專案程式碼採 [MIT License](LICENSE) 開源釋出（Copyright © 2026 Sloth8497）；內嵌字型圖集源自 [GenRyuMin](https://github.com/ButTaiwan/genryu-font)，適用 SIL Open Font License 1.1。

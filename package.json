@@ -1,6 +1,7 @@
 {
   "name": "logograph",
-  "author": "SlothLover",
+  "author": "Sloth8497",
+  "license": "MIT",
   "version": "0.1.0",
   "keywords": [
     "pebble-app",
