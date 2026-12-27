@@ -1,5 +1,5 @@
 {
-  "name": "zh-tw-tread-washi",
+  "name": "logograph",
   "author": "ping840907",
   "version": "0.1.0",
   "keywords": [
@@ -13,7 +13,7 @@
     "@rebble/clay": "^1.1.0"
   },
   "pebble": {
-    "displayName": "時律・和紙履帶",
+    "displayName": "Logograph",
     "uuid": "9c7d4b2a-8f31-4e6c-b19e-5a2d7c8f1042",
     "sdkVersion": "3",
     "enableMultiJS": true,

@@ -17,7 +17,7 @@ module.exports = function(minified) {
   var I18N = {
     zh: {
       ids: {
-        heading_title: '時律・機械履帶 設定',
+        heading_title: 'Logograph 設定',
         heading_colors: '調色',
         heading_numerals: '數字字樣',
         heading_format: '時間格式與版面',
@@ -83,7 +83,7 @@ module.exports = function(minified) {
     },
     en: {
       ids: {
-        heading_title: 'Mechanical Tread Settings',
+        heading_title: 'Logograph Settings',
         heading_colors: 'Colors',
         heading_numerals: 'Numerals',
         heading_format: 'Format & Layout',
@@ -149,7 +149,7 @@ module.exports = function(minified) {
     },
     ja: {
       ids: {
-        heading_title: '時律・機械ベルト 設定',
+        heading_title: 'Logograph 設定',
         heading_colors: 'カラー',
         heading_numerals: '数字スタイル',
         heading_format: '時刻フォーマットと配置',
